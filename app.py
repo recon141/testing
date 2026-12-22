@@ -18,6 +18,7 @@ st.set_page_config(
 )
 
 st.markdown("""
+
 <style>
     .stApp {
         background: #ffffff;
@@ -32,6 +33,7 @@ st.markdown("""
         color: #111111;
     }
 
+    /* 모든 버튼의 배경과 글자색 */
     .stButton > button {
         background: #111111 !important;
         color: #ffffff !important;
@@ -41,13 +43,28 @@ st.markdown("""
         font-weight: 600;
     }
 
+    /* 버튼 내부 글자에도 흰색 적용 */
+    .stButton > button * {
+        color: #ffffff !important;
+    }
+
+    /* 마우스를 올렸을 때 */
     .stButton > button:hover {
         background: #333333 !important;
         color: #ffffff !important;
     }
 
+    .stButton > button:hover * {
+        color: #ffffff !important;
+    }
+
+    /* 비활성화된 버튼 */
     .stButton > button:disabled {
         background: #777777 !important;
+        color: #ffffff !important;
+    }
+
+    .stButton > button:disabled * {
         color: #ffffff !important;
     }
 
@@ -85,7 +102,7 @@ st.markdown("""
         font-size: 0.88rem;
     }
 </style>
-""", unsafe_allow_html=True)
+
 
 
 # --------------------------------------------------
